@@ -1,7 +1,7 @@
 # Stacks Foundation Grant Launchpad<!-- omit in toc -->
 
 <p align="center">
-  <img src="./assets/images/grant_program_header.png" style="width:1300px";>
+  <img src="./docs/assets/images/grant_program_header.png" style="width:1300px";>
 </p>
 
 ---
